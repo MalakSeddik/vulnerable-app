@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## SQL Injection Demo
+<img width="421" height="403" alt="image" src="https://github.com/user-attachments/assets/a56564a9-16d2-4f0e-b12a-ee308e7ee9cd" />
+
+## XSS Demo  
+<img width="561" height="565" alt="image" src="https://github.com/user-attachments/assets/9276cafc-b8c8-4aea-91a7-ecb83bbefb83" />
+
